@@ -10,4 +10,3 @@ namespace Tyuiu.EsikovK.Sprint0.Task2.V0
         }
     }
 }
-\
