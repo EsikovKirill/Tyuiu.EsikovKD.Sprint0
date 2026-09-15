@@ -2,4 +2,7 @@
   <Folder Name="/Task0/">
     <Project Path="Tyuiu.EsikovK.Sprint0.Task0.V0/Tyuiu.EsikovK.Sprint0.Task0.V0.csproj" Id="80c20fd7-9cd7-4e69-82fc-6b4ec2344f20" />
   </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.EsikovK.Sprint0.Task1.V0/Tyuiu.EsikovK.Sprint0.Task1.V0.csproj" Id="98e52260-ab05-47bc-8e1f-af3a8e0d4639" />
+  </Folder>
 </Solution>
