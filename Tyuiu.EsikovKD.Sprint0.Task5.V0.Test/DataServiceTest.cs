@@ -25,4 +25,3 @@ namespace Tyuiu.EsikovKD.Sprint0.Task5.V0.Test
             Assert.AreEqual(3, DataService.Division(9, 3));
         }
     }
-}
